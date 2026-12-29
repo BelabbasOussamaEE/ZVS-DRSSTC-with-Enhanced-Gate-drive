@@ -5,7 +5,7 @@ In this project we strive to design and implement a tesla coil driver circuit ba
 
 An important requirement was that it can be constructed using a small number of easily obtainable parts. one that is much simpler than the usual halfbridge topology. 
 
-The first obvious solution was to just use a gate driver IC exactly as demonstrated by Piernas in this Hackaday.io page : https://hackaday.io/project/162935-piernass-fast-zvs-mazzilli-driver
+The easiest solution was to just use a gate driver IC exactly as demonstrated by Piernas in this Hackaday.io page : https://hackaday.io/project/162935-piernass-fast-zvs-mazzilli-driver
 
 But because we could not find any gate drive ICs in our university's stock that day , we decided to look for alternatives on the High voltage forums , and we came across this solution by @davenki : 
 <img width="1662" height="913" alt="image" src="https://github.com/user-attachments/assets/585a2421-00b3-4564-a5cb-36139858ea59" />
