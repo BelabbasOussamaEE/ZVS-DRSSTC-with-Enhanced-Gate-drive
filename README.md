@@ -23,7 +23,7 @@ When U2's drain falls, D2 conducts and drags the base down through R7. Q1 turns 
 
 We start by comparing the Vgs wavefroms in both designs : 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b6861f7a-bf51-4b0c-b9b0-3150cc9cb638" />
-at the operating frequency of about 150khz, the improved design beats the standard one in terms of rise times, this margin will only grow as the frequency increases, until reaching a point where the standard drive fails to hold the gate above Vthreshold enough time.
+at the operating frequency of about 150khz, the improved design beats the standard one in terms of rise times, this margin will only grow as the frequency increases, until reaching a point where the standard drive fails to hold the gate above Vthreshold for enough time.
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/927307fa-0dd6-44fe-9e3c-f0ff54834ee8" />
 
