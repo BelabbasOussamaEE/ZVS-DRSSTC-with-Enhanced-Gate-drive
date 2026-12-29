@@ -15,6 +15,8 @@ The Basic idea is to use a class AB power amplifier to increase the gate drive c
 
 <img width="1829" height="761" alt="image" src="https://github.com/user-attachments/assets/790213b9-fcd5-4594-8faa-720daf19dece" />
 
+And we have made sure to compare this circuit's performance to that of the standard resistive gate drive used in unmodified circuit :
+<img width="1657" height="723" alt="image" src="https://github.com/user-attachments/assets/c81a8b17-5465-446b-b0e6-d40483735f87" />
 
 
 
