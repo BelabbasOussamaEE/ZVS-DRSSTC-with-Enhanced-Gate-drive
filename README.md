@@ -13,6 +13,8 @@ https://highvoltageforum.net/index.php?topic=3057.msg21792#msg21792
 
 The Basic idea is to use a class AB power amplifier to increase the gate drive current and reduce fall/rise times of the gate voltage. we decided to only leave the very bare minimum of components for this circuit to stay operational, and we came up with the following schematic : 
 
+<img width="1829" height="761" alt="image" src="https://github.com/user-attachments/assets/790213b9-fcd5-4594-8faa-720daf19dece" />
+
 
 
 
