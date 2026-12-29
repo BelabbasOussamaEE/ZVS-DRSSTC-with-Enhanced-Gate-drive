@@ -18,5 +18,8 @@ The Basic idea is to use a class AB power amplifier to increase the gate drive c
 And we have made sure to compare this circuit's performance to that of the standard resistive gate drive used in unmodified circuit :
 <img width="1657" height="723" alt="image" src="https://github.com/user-attachments/assets/c81a8b17-5465-446b-b0e6-d40483735f87" />
 
+We start by comparing the Vgs wavefroms in both designs : 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b6861f7a-bf51-4b0c-b9b0-3150cc9cb638" />
+at the operating frequency of about 150khz, the improved design beats the standard one in terms of rise times, this margin will only grow as the frequency increases, until reaching a point where the standard drive fails to hold the gate above Vthreshold enough time.
 
 
