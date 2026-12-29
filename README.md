@@ -11,4 +11,8 @@ But because we could not find any gate drive ICs in our university's stock that 
 <img width="1662" height="913" alt="image" src="https://github.com/user-attachments/assets/585a2421-00b3-4564-a5cb-36139858ea59" />
 https://highvoltageforum.net/index.php?topic=3057.msg21792#msg21792
 
+The Basic idea is to use a class AB power amplifier to increase the gate drive current and reduce fall/rise times of the gate voltage. we decided to only leave the very bare minimum of components for this circuit to stay operational, and we came up with the following schematic : 
+
+<img width="1570" height="694" alt="image" src="https://github.com/user-attachments/assets/b3553137-2d08-44be-9ca8-1b82e8e5edc0" />
+
 
