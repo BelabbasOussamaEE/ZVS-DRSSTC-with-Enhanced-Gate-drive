@@ -1,7 +1,7 @@
-# ZVS-DRSSTC-with-Enhanced-Gate-drive
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0bf2ab3-d91f-4631-80fc-3f6e03335591" /># ZVS-DRSSTC-with-Enhanced-Gate-drive
 Driving a Tesla coil using the Known mazzili driver , but with enhanced gate drive and higher input voltage 
 
-In this project we strive to design and implement a tesla coil driver circuit based on the well-known mazzili ZVS driver, with an improved gate drive stage that could handle the high switching frequencies required to run a tesla coil.
+In this project we strive to design and implement a tesla coil driver circuit based on the well-known mazzili ZVS driver, with an improved gate drive stage that could handle the high switching frequencies required to run a tesla coil.With
 
 An important requirement was that it can be constructed using a small number of easily obtainable parts. one that is much simpler than the usual halfbridge topology. 
 
@@ -36,6 +36,8 @@ Decreasing the pullup resistor value (227.5ohm) decreases the rise time (due to 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5150e6d2-c272-4eac-9f48-0b6f76b00ca5" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb29f133-2085-4105-b765-3c88fe56aa13" />
 
-With the Coupling Set to zero , the primary coil oscillates at about 168khz , call this Fp : 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1ededa0f-788c-474c-9454-b5b2031e4fd3" />
+By the Coupling Set to zero and changing a few values, the primary coil oscillates at about 153khz , call this Fp , the frequency of the primary oscillator.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cc26ff0e-3853-455b-94c9-128dabf9c5f8" />
 
+The quarter wave resonance of the secondary coil is Fs = 153.4khz (measured when unloaded)
+By adding the secondary coil back (coupling about 2.44), we obtain a coupled oscillator, and the ZVS driver picks a pole to oscillate at .
