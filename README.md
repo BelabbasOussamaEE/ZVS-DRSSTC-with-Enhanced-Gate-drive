@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0bf2ab3-d91f-4631-80fc-3f6e03335591" /># ZVS-DRSSTC-with-Enhanced-Gate-drive
 Driving a Tesla coil using the Known mazzili driver , but with enhanced gate drive and higher input voltage 
 
 In this project we strive to design and implement a tesla coil driver circuit based on the well-known mazzili ZVS driver, with an improved gate drive stage that could handle the high switching frequencies required to run a tesla coil.With
