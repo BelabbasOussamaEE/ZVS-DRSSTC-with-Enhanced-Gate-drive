@@ -45,8 +45,7 @@ By adding the secondary coil back (coupling about 2.44), we obtain a coupled osc
 
 In this case the driver chose the lower pole .
 
-But if we decrease the loading on the secondary coil, the driver chooses to the upper pole 
-
+Changing the secondary side loading changes the frequency 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/595813d4-f487-4948-8256-7be0f1938066" />
 
 The poles can be predicted using the following formula 
