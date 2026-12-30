@@ -20,9 +20,10 @@ And we have made sure to compare this circuit's performance to that of the stand
 
 When U2's drain is high, D2 is off, and the 227.5 Ω pulls the base up to 19 V. Q1 turns on and charges U1's gate.
 When U2's drain falls, D2 conducts and drags the base down through R7. Q1 turns off and Q3 turns on, discharging the gate.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/302d4f6f-61ca-417e-9943-c3abfe724abd" />
 
-And Because Q3 can never drag Vgs_U1 lower than [Vf(D2) + Vds(on)_U2 + Vbe(Q3) ] = [0.8 + Vds(on)_U2 + 0.7 ] = Vds(on) + 1.5V, we decided to add D4 and C4 to shift the entire gate waveform down by 4.7V (once C4 is charged to 4.7V , D4 conducts and C4 starts acting like a constant voltage source).
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94eb9ab2-e6d8-4987-a663-b2092ce77b31" />
+
+And Because Q3 can never drag Vgs_U1 lower than [Vf(D2) + Vds(on)_U2 + Vbe(Q3) ] = [0.8 + Vds(on)_U2 + 0.7 ] = Vds(on) + 1.5V, as seen in the above illustration (Voltage at the emmiter of Q3) ( we decided to add D4 and C4 to shift the entire gate waveform down by 4.7V (once C4 is charged to 4.7V , D4 conducts and C4 starts acting like a constant voltage source).
 This is needed due to the Q3 requiring at least 0.7V across its emmiter and base to keep pulling charge out of U1's gate.
 And this is why the supply voltage is 19V, to compensate for that shift, if it were 12V only, the gate voltage would not surpass 7.3V.
 
@@ -40,7 +41,7 @@ With the Coupling Set to zero , the primary coil oscillates at about 153khz , ca
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cc26ff0e-3853-455b-94c9-128dabf9c5f8" />
 
 The quarter wave resonance of the secondary coil is Fs = 153.4khz (measured when unloaded)
-By adding the secondary coil back (coupling about 2.44), we obtain a coupled oscillator, and the ZVS driver picks a pole to oscillate at .
+By adding the secondary coil back (coupling about 0.244), we obtain a coupled oscillator, and the ZVS driver picks a pole to oscillate at .
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3e81a6ef-fba7-4f56-91a2-496dbfa3c1e3" />
 
 In this simulation the oscillator chose the lower pole .
@@ -135,13 +136,39 @@ Collaborators :
           
 @dexterab : 
 
-            - Constructing the ZVS driver's wooden casing
+            - Constructing the ZVS driver's wooden casing 
             
             - Assembling the final tesla coil system.
             
             - Ensured the proper grounding of the system.
+@massil : 
+            -Soldering the capacitor bank
+
+@saadouali-hash :
+
+                  - Helped in the contruction of the driver's wooden casing 
+                  - soldering the inductive chokes feeding the LC tank
+                  
            
 Special thanks to the Inelectronics Scientific Club (ISC) as a whole for providing us with the 220V to 48V step down transformer and the power drill.
 
 
+Models used : 
 
+* From POWBJT.LIB in github.com/kicad-spice-library/KiCad-Spice-Library
+.MODEL BD175_6 NPN (IS=345F NF=1 BF=175 VAF=120 IKF=1 ISE=594P NE=2
++ BR=4 NR=1 VAR=20 IKR=1.5 RE=68.8M RB=.275 RC=27.5M XTB=1.5
++ CJE=98.6P VJE=.6 MJE=.3 CJC=64P VJC=.22 MJC=.2 TF=17N TR=240N)
+.MODEL BD175_10 NPN (IS=345F NF=1 BF=275 VAF=120 IKF=1 ISE=378P NE=2
++ BR=4 NR=1 VAR=20 IKR=1.5 RE=68.8M RB=.275 RC=27.5M XTB=1.5
++ CJE=98.6P VJE=.6 MJE=.3 CJC=64P VJC=.22 MJC=.2 TF=17N TR=240N)
+.MODEL BD175_16 NPN (IS=345F NF=1 BF=437 VAF=120 IKF=1 ISE=237P NE=2
++ BR=4 NR=1 VAR=20 IKR=1.5 RE=68.8M RB=.275 RC=27.5M XTB=1.5
++ CJE=98.6P VJE=.6 MJE=.3 CJC=64P VJC=.22 MJC=.2 TF=17N TR=240N)
+.MODEL BD176_6 PNP (IS=385F NF=1 BF=112 VAF=120 IKF=1 ISE=396P NE=2
++ BR=4 NR=1 VAR=20 IKR=1.5 RE=85.5M RB=.342 RC=34.2M XTB=1.5
++ CJE=220P VJE=.6 MJE=.3 CJC=143P VJC=.22 MJC=.2 TF=17N TR=240N)
+.MODEL BD176_10 PNP (IS=385F NF=1 BF=176 VAF=120 IKF=1 ISE=252P NE=2
++ BR=4 NR=1 VAR=20 IKR=1.5 RE=85.5M RB=.342 RC=34.2M XTB=1.5
++ CJE=220P VJE=.6 MJE=.3 CJC=143P VJC=.22 MJC=.2 TF=17N TR=240N)
+.model UF4007 D(IS=3.28772u N=3.97671 RS=0.149734 IKF=0.15 EG=1.11 XTI=3 CJO=29.2655p VJ=0.851862 M=0.334552 FC=0.5 TT=184.973n BV=1000 IBV=0.2)
