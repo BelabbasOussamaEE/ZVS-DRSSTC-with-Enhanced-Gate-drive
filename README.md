@@ -60,7 +60,7 @@ We start by mounting the MOSFETS onto their corresponding heatsinks using therma
 We then assemble the wooden casing of the driver, solder the chokes and the terminal blocks :
 <img width="2560" height="1920" alt="photo_8_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/c936d689-6f83-413b-884c-e361956bb44c" />
 
-Then we proceed by soldering twisted pairs to the gate source terminales, and to the cathodes of the feedback diodes (UF4007) , the pairs are necessary to reduce the stray inductance in the gate loops, that may cause ringing and overshoots in the gate voltages.
+Then we proceed by soldering twisted pairs to the gate source terminales, and to the cathodes of the feedback diodes (UF4007) , the pairs are necessary to reduce the stray inductance in the gate loops, that may cause ringing and overshoots in the gate voltages.(notice that we did not add the 2.7ohm series gate resistors).
 <img width="2560" height="1920" alt="photo_7_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/e811f844-86af-4b79-9564-7c581ccfe25c" />
 
 Then we start assembling the gate drive circuit on a breadboard 
@@ -74,6 +74,7 @@ The gate waveforms are shown below :
 
 -gate waveform with the DC source being turned on (filtered the output of the full bridge rectifier)
 <img width="2560" height="1436" alt="photo_4_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/3d63f16b-0ddc-4fb7-8b58-a047e1c7db2e" />
+The overshoots happen due to the unaccounted for stray inductances in the breadboard and wires.
 
 Now that the circuit is working , we can finally solder the components on a perfboard and connect it to the inverter :
 <img width="2560" height="1920" alt="photo_16_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/570dfffa-ba1b-4b02-9693-c0a0696c180c" />
