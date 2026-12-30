@@ -54,7 +54,15 @@ The poles can be predicted using the following formula
 ////////////////////
 Now that the simulation validated the proposed schematic , we move to the prototyping phase : 
 
-We start by mounting the MOSFETS onto their corresponding heatsinks using thermal paste, and soldering the 1k pull down resistors across the gates and sources, along with the 18V bidirectional zener clamp across the same terminales.
+We start by mounting the MOSFETS onto their corresponding heatsinks using thermal paste, and soldering the 1k pull down resistors across the gates and sources, along with the 18V bidirectional zener clamp across the same two terminales.
 <img width="2560" height="1920" alt="photo_24_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/a2c943ea-1653-4d18-8bf9-c290719d58c8" />
+
+Then we proceed by soldering twisted pairs to the gate source terminales, and to the cathodes of the feedback diodes (UF4007) , the pairs are necessary to reduce the stray inductance in the gate loops, that may cause ringing and overshoots in the gate voltages.
+<img width="2560" height="1920" alt="photo_7_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/e811f844-86af-4b79-9564-7c581ccfe25c" />
+
+Then we start assembling the gate drive circuit on a breadboard 
+<img width="1920" height="2560" alt="photo_10_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/6aa3ad94-4357-4ad5-ab47-c09e170455a1" />
+
+
 
 
