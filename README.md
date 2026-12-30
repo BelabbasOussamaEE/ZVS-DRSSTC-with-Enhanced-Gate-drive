@@ -43,13 +43,10 @@ The quarter wave resonance of the secondary coil is Fs = 153.4khz (measured when
 By adding the secondary coil back (coupling about 2.44), we obtain a coupled oscillator, and the ZVS driver picks a pole to oscillate at .
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3e81a6ef-fba7-4f56-91a2-496dbfa3c1e3" />
 
-In this case the driver chose the lower pole .
+In this simulation the oscillator chose the lower pole .
 
 Changing the secondary side loading changes the frequency 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/595813d4-f487-4948-8256-7be0f1938066" />
-
-The poles can be predicted using the following formula 
-
 
 ////////////////////
 Now that the simulation validated the proposed schematic , we move to the prototyping phase : 
@@ -89,10 +86,16 @@ We form a parallel resonant capacitor bank by soldering two 470nf 250V capacitor
 <img width="1920" height="2560" alt="photo_13_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/9aebeb15-ac62-4ec0-b462-8b59b2dff867" />
 <img width="960" height="1280" alt="photo_12_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/16c3e75a-17ca-4355-825d-e4be04d3ff56" />
 
-And we now assemble the final system : 
+And we now assemble the final system (yes in this revision , we were still using the breadboard):
 <img width="1080" height="2400" alt="photo_2026-12-30_03-22-53" src="https://github.com/user-attachments/assets/3797dc5e-0273-46d3-9eb9-adcd0c1b2241" />
+<img width="960" height="1280" alt="photo_2026-12-30_03-28-40" src="https://github.com/user-attachments/assets/96c63953-55c6-41c4-b4f3-7177d52fc318" />
 
 
+Demonstrations : 
+
+Wireless energy demo : https://youtu.be/qqPsEMmhQsM.
+
+Tesla coil demo : https://youtube.com/shorts/eo-2LRAaB9U?feature=share.
 
 
 
