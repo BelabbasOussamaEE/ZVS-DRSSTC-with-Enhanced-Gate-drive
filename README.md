@@ -97,8 +97,29 @@ Wireless energy demo : https://youtu.be/qqPsEMmhQsM.
 
 Tesla coil demo : https://youtube.com/shorts/eo-2LRAaB9U?feature=share.
 
+Collaborators :
+@yacine-abd11 : - designed the layout for the gate drive circuit.
+                - assembled and soldered the perfboard prototype.
+                - helped in the recording of the gate waveforms for the breadboard protoype.
 
+@idir456 : - CO-designed the improved gate drive circuit.
+           - Derived a model to predict the upper and lower poles of the coupled system.
+           - Helped in the troubleshooting of the prototype
+           - Carried out measurement for the frequency of the oscillator with and without secondary loading.
+           - Computed a proper value for the primary side resonant capacitor
+           - verified simulation results expirementally.
 
+@banes1 : - Assembled the breadboard prototype.
+          - helped in the troubleshooting of the breadboard version.
+          - recording the gate and LC tank voltage waveforms for the breadboard version.
+          
+@Anniii888 : - Recording the gate-source, drain, and LC tank voltage waveforms of the perfboard version.
+          
+@dexterab : - Constructing the ZVS driver's wooden casing.
+            - Assembling the final tesla coil system.
+            - Ensured the proper grounding of the system.
+           
+Special thanks to the Inelectronics Scientific Club (ISC) as a whole for providing us with the 220V to 48V step down transformer and the power drill.
 
 
 
