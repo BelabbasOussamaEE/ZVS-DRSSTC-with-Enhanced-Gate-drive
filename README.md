@@ -32,7 +32,9 @@ at the operating frequency of about 150khz, the improved design beats the standa
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/927307fa-0dd6-44fe-9e3c-f0ff54834ee8" />
 
-Decreasing the pullup resistor value (227.5ohm) decreases the rise time (due to increased base drive current) but also increases that resistor's power dissipation . using LTspice we iteratively changes R_pullup until we found that 227.5ohms only dissipated about 0.16W per resistor in the parallel combination , while allowing Vgs to rise to Vgs=10V within about 100ns (Rds(on) is rated at 10V)
+Decreasing the pullup resistor value (227.5ohm) decreases the rise time (due to increased base drive current) but also increases that resistor's power dissipation . using LTspice we iteratively changes R_pullup until we found that 227.5ohms only dissipated about 0.16W per resistor in the parallel combination , while allowing Vgs to rise to Vgs=10V within about 140ns (Rds(on) is rated at 10V)
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5150e6d2-c272-4eac-9f48-0b6f76b00ca5" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb29f133-2085-4105-b765-3c88fe56aa13" />
+
+
 
