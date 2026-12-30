@@ -20,6 +20,11 @@ And we have made sure to compare this circuit's performance to that of the stand
 
 When U2's drain is high, D2 is off, and the 227.5 Ω pulls the base up to 19 V. Q1 turns on and charges U1's gate.
 When U2's drain falls, D2 conducts and drags the base down through R7. Q1 turns off and Q3 turns on, discharging the gate.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/302d4f6f-61ca-417e-9943-c3abfe724abd" />
+
+And Because Q3 can never drag Vgs_U1 lower than [Vf(D2) + Vds(on)_U2 + Vbe(Q3) ] = [0.8 + Vds(on)_U2 + 0.7 ] = Vds(on) + 1.5V, we decided to add D4 and C4 to shift the entire gate waveform down by 4.7V (once C4 is charged to 4.7V , D4 conducts and C4 starts acting like a constant voltage source).
+This is needed due to the Q3 requiring at least 0.7V across its emmiter and base to keep pulling charge out of U1's gate.
+And this is why the supply voltage is 19V, to compensate for that shift, if it were 12V only, the gate voltage would not surpass 7.3V.
 
 We start by comparing the Vgs wavefroms in both designs : 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b6861f7a-bf51-4b0c-b9b0-3150cc9cb638" />
@@ -27,4 +32,4 @@ at the operating frequency of about 150khz, the improved design beats the standa
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/927307fa-0dd6-44fe-9e3c-f0ff54834ee8" />
 
-
+Decreasing the pullup resistor value (227.5ohm) decreases the rise time (due to increased base drive current) but also increases that resistor's power dissipation . using LTspice, we found that 227.5ohms only dissipated about 0.14W per resistor in the parallel combination , while allowing Vgs to rise to Vgs=10V within about 100ns
