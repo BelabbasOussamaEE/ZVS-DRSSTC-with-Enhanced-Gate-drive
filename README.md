@@ -81,6 +81,20 @@ Now that the circuit is working , we can finally solder the components on a perf
 <img width="2560" height="1920" alt="photo_20_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/1aaf7eea-d57a-43aa-b0d1-d3bfaee70f03" />
 <img width="2560" height="1920" alt="photo_19_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/1cb9491c-c5d5-497c-bfa6-314a3872780d" />
 
+Photos of the driver's final state is shown below :
+<img width="2560" height="1920" alt="photo_21_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/c7c5eb40-868d-495d-9972-585daecde939" />
+<img width="1920" height="2560" alt="photo_22_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/c5b2e543-733f-440e-a572-7d46e0df6e5d" />
+
+We form a parallel resonant capacitor bank by soldering two 470nf 250V capacitors in series, then adding 4X 10nF 1600V capacitors in parallel with that series combination , yielding a total capacitance of 268.6nF .
+<img width="1920" height="2560" alt="photo_13_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/9aebeb15-ac62-4ec0-b462-8b59b2dff867" />
+<img width="960" height="1280" alt="photo_12_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/16c3e75a-17ca-4355-825d-e4be04d3ff56" />
+
+And we now assemble the final system : 
+<img width="1080" height="2400" alt="photo_2026-12-30_03-22-53" src="https://github.com/user-attachments/assets/3797dc5e-0273-46d3-9eb9-adcd0c1b2241" />
+
+
+
+
 
 
 
