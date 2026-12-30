@@ -57,6 +57,9 @@ Now that the simulation validated the proposed schematic , we move to the protot
 We start by mounting the MOSFETS onto their corresponding heatsinks using thermal paste, and soldering the 1k pull down resistors across the gates and sources, along with the 18V bidirectional zener clamp across the same two terminales.
 <img width="2560" height="1920" alt="photo_24_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/a2c943ea-1653-4d18-8bf9-c290719d58c8" />
 
+We then assemble the wooden casing of the driver, solder the chokes and the terminal blocks :
+<img width="2560" height="1920" alt="photo_8_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/c936d689-6f83-413b-884c-e361956bb44c" />
+
 Then we proceed by soldering twisted pairs to the gate source terminales, and to the cathodes of the feedback diodes (UF4007) , the pairs are necessary to reduce the stray inductance in the gate loops, that may cause ringing and overshoots in the gate voltages.
 <img width="2560" height="1920" alt="photo_7_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/e811f844-86af-4b79-9564-7c581ccfe25c" />
 
@@ -65,10 +68,18 @@ Then we start assembling the gate drive circuit on a breadboard
 
 The circuit is tested by connecting an LC tank across the drains , with C = 1uf and L = 8uH for an oscillation frequency of about 55khz,
 The gate waveforms are shown below :
+
 -gate waveform with only the 19V adapter providing power 
 <img width="2560" height="1436" alt="photo_5_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/06eda213-ea5d-412e-a191-2db05abea4bc" />
--gate waveform with the DC source being turned on (firltered the output of the full bridge rectifier)
+
+-gate waveform with the DC source being turned on (filtered the output of the full bridge rectifier)
 <img width="2560" height="1436" alt="photo_4_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/3d63f16b-0ddc-4fb7-8b58-a047e1c7db2e" />
+
+Now that the circuit is working , we can finally solder the components on a perfboard and connect it to the inverter :
+<img width="2560" height="1920" alt="photo_16_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/570dfffa-ba1b-4b02-9693-c0a0696c180c" />
+<img width="2560" height="1920" alt="photo_20_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/1aaf7eea-d57a-43aa-b0d1-d3bfaee70f03" />
+<img width="2560" height="1920" alt="photo_19_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/1cb9491c-c5d5-497c-bfa6-314a3872780d" />
+
 
 
 
