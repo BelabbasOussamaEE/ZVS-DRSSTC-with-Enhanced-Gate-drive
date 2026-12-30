@@ -43,3 +43,19 @@ The quarter wave resonance of the secondary coil is Fs = 153.4khz (measured when
 By adding the secondary coil back (coupling about 2.44), we obtain a coupled oscillator, and the ZVS driver picks a pole to oscillate at .
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3e81a6ef-fba7-4f56-91a2-496dbfa3c1e3" />
 
+In this case the driver chose the lower pole .
+
+But if we decrease the loading on the secondary coil, the driver chooses to the upper pole 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/595813d4-f487-4948-8256-7be0f1938066" />
+
+The poles can be predicted using the following formula 
+
+
+////////////////////
+Now that the simulation validated the proposed schematic , we move to the prototyping phase : 
+
+We start by mounting the MOSFETS onto their corresponding heatsinks using thermal paste, and soldering the 1k pull down resistors across the gates and sources, along with the 18V bidirectional zener clamp across the same terminales.
+<img width="2560" height="1920" alt="photo_24_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/a2c943ea-1653-4d18-8bf9-c290719d58c8" />
+
+
