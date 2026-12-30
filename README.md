@@ -36,7 +36,7 @@ Decreasing the pullup resistor value (227.5ohm) decreases the rise time (due to 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5150e6d2-c272-4eac-9f48-0b6f76b00ca5" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb29f133-2085-4105-b765-3c88fe56aa13" />
 
-By the Coupling Set to zero and changing a few values, the primary coil oscillates at about 153khz , call this Fp , the frequency of the primary oscillator.
+With the Coupling Set to zero , the primary coil oscillates at about 153khz , call this Fp , the frequency of the primary oscillator.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cc26ff0e-3853-455b-94c9-128dabf9c5f8" />
 
 The quarter wave resonance of the secondary coil is Fs = 153.4khz (measured when unloaded)
