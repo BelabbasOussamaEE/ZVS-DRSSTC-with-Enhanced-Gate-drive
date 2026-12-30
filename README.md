@@ -1,6 +1,7 @@
 Driving a Tesla coil using the Known mazzili driver , but with enhanced gate drive and higher input voltage 
 
-In this project we strive to design and implement a tesla coil driver circuit based on the well-known mazzili ZVS driver, with an improved gate drive stage that could handle the high switching frequencies required to run a tesla coil.With
+In this project we strive to design and implement a tesla coil driver circuit based on the well-known mazzili ZVS driver, with an improved gate drive stage that could handle the high switching frequencies required to run a tesla coil.
+
 
 An important requirement was that it can be constructed using a small number of easily obtainable parts. one that is much simpler than the usual halfbridge topology. 
 
