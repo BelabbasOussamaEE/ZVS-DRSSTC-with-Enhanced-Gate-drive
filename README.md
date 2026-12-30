@@ -63,6 +63,13 @@ Then we proceed by soldering twisted pairs to the gate source terminales, and to
 Then we start assembling the gate drive circuit on a breadboard 
 <img width="1920" height="2560" alt="photo_10_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/6aa3ad94-4357-4ad5-ab47-c09e170455a1" />
 
+The circuit is tested by connecting an LC tank across the drains , with C = 1uf and L = 8uH for an oscillation frequency of about 55khz,
+The gate waveforms are shown below :
+-gate waveform with only the 19V adapter providing power 
+<img width="2560" height="1436" alt="photo_5_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/06eda213-ea5d-412e-a191-2db05abea4bc" />
+-gate waveform with the DC source being turned on (firltered the output of the full bridge rectifier)
+<img width="2560" height="1436" alt="photo_4_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/3d63f16b-0ddc-4fb7-8b58-a047e1c7db2e" />
+
 
 
 
