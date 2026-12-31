@@ -74,8 +74,9 @@ and the predicted upper and lower poles are:
 
 <img width="1080" height="1238" alt="gh" src="https://github.com/user-attachments/assets/e9c5aef5-e385-4645-9f8c-90689c38cca3" />
 <img width="707" height="1280" alt="fg" src="https://github.com/user-attachments/assets/6dee0fa0-4f37-405b-a05a-1793869544fc" />
+The small error may be attributed to Fp, because removing the secondary coil and measuring the driver's frequency is always more accurate than computing it ,(The Mazzili driver oscillates at a slightly different frequency than omega0 if the inductive chokes are not very large compared to the primary's inductance, and also due to the stray inductances in the system)
 
-The driver initially started oscillating at the lower pole (powered only by 19V source), but as soon as the DC source was turned on , the driver jumped to the upper pole due to the arc loading the secondary coil. To get the best arc output, the operating frequency of the driver must be as close as possible to Fs.
+The driver initially started oscillating at the lower pole (powered only by 19V source), but as soon as the DC source was turned on , the driver jumped to the upper pole due to the arc loading the secondary coil, causing the arc to disappear. To get the best arc output, the operating frequency of the driver must be as close as possible to Fs.
 
 A good tuning strategy is to make the upper pole as close as possible to Fs, because the driver usually locks onto the upper one when the secondary gets loaded by an arc, as observed by forum members in the thread mentioned above.
 
