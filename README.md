@@ -24,7 +24,7 @@ When U2's drain falls, D2 conducts and drags the base down through R7. Q1 turns 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/94eb9ab2-e6d8-4987-a663-b2092ce77b31" />
 
 And Because Q3 can never drag Vgs_U1 lower than [Vf(D2) + Vds(on)_U2 + Vbe(Q3) ] = [0.8 + Vds(on)_U2 + 0.7 ] = Vds(on) + 1.5V, as seen in the above illustration (Voltage at the emmiter of Q3) ( we decided to add D4 and C4 to shift the entire gate waveform down by 4.7V (once C4 is charged to 4.7V , D4 conducts and C4 starts acting like a constant voltage source).
-This is needed due to the Q3 requiring at least 0.7V across its emmiter and base to keep pulling charge out of U1's gate.
+This is needed due to the Q3 requiring at least 0.7V across its emmiter and base to stay on and keep pulling charge out of U1's gate.
 And this is why the supply voltage is 19V, to compensate for that shift, if it were 12V only, the gate voltage would not surpass 7.3V.
 
 We start by comparing the Vgs wavefroms in both designs : 
@@ -44,10 +44,38 @@ The quarter wave resonance of the secondary coil is Fs = 153.4khz (measured when
 By adding the secondary coil back (coupling about 0.244), we obtain a coupled oscillator, and the ZVS driver picks a pole to oscillate at .
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3e81a6ef-fba7-4f56-91a2-496dbfa3c1e3" />
 
-In this simulation the oscillator chose the lower pole .
+In this simulation the oscillator chose the lower pole . the upper and lower poles (in the ideal lossless case where secondary side resistance = 0) can be found by the following formula : 
+
+<img width="2007" height="391" alt="image" src="https://github.com/user-attachments/assets/44451b2c-fca7-4b03-a4c7-6dcbc83574ed" />
+
 
 Changing the secondary side loading changes the frequency 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/595813d4-f487-4948-8256-7be0f1938066" />
+
+After changing the height of the primary coil and the primary side capacitance (C<sub>p</sub> = 235 nF), we compute the inductive parameters of the system using a Matlab and C++ script : 
+
+<img width="661" height="285" alt="image" src="https://github.com/user-attachments/assets/9f22a9d4-f38b-4715-9170-98247f71f004" />
+
+
+Knowing that k = 0.3045, C<sub>p</sub> = 235 nF and L<sub>p</sub> = 3.15 µH, we first compute the primary resonance:
+
+<img width="2395" height="353" alt="eq_fp" src="https://github.com/user-attachments/assets/4a55f483-257f-4472-970f-c510d552b120" />
+
+Then, knowing that F<sub>s</sub> = 153.4 kHz, we get:
+
+<img width="1330" height="313" alt="eq_rho" src="https://github.com/user-attachments/assets/79f0311f-5dc8-4998-a175-7cb72376ff35" />
+
+and the predicted upper and lower poles are:
+
+| Pole  | Predicted | Measured  | Difference |
+|-------|-----------|-----------|------------|
+| Lower | 143.6 kHz | 142.6 kHz | +0.7 %     |
+| Upper | 207.4 kHz | 206.7 kHz | +0.3 %     |
+
+<img width="1080" height="1238" alt="gh" src="https://github.com/user-attachments/assets/e9c5aef5-e385-4645-9f8c-90689c38cca3" />
+<img width="707" height="1280" alt="fg" src="https://github.com/user-attachments/assets/6dee0fa0-4f37-405b-a05a-1793869544fc" />
+
+The driver initially started oscillating at the lower pole (powered only by 19V source), but as soon as the DC source was turned on , the driver jumped to the upper pole due to the arc loading the secondary coil. to get the best arc output, the operating frequency of the driver must be as close as possible to Fs.
 
 ////////////////////
 Now that the simulation validated the proposed schematic , we move to the prototyping phase : 
@@ -79,7 +107,7 @@ Now that the circuit is working , we can finally solder the components on a perf
 <img width="2560" height="1920" alt="photo_20_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/1aaf7eea-d57a-43aa-b0d1-d3bfaee70f03" />
 <img width="2560" height="1920" alt="photo_19_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/1cb9491c-c5d5-497c-bfa6-314a3872780d" />
 
-Photos of the driver's final state is shown below :
+Photos of the semi-finalized are shown below :
 <img width="2560" height="1920" alt="photo_21_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/c7c5eb40-868d-495d-9972-585daecde939" />
 <img width="1920" height="2560" alt="photo_22_2026-12-29_20-48-54" src="https://github.com/user-attachments/assets/c5b2e543-733f-440e-a572-7d46e0df6e5d" />
 
